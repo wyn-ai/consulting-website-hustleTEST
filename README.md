@@ -11,7 +11,9 @@ Open `index.html` and replace the bracketed placeholders:
 - The testimonial, client name and job title
 - `you@yourfirm.com`, `[+00 0000 0000]`, `[City, Country]`
 
-The accent colour is `#8F6228`; search for it in `index.html` to change it.
+## Light and dark theme
+
+The nav has a toggle button. The first visit follows the visitor's system setting, and their choice is remembered on that device. All colours for both themes are CSS variables at the top of the `<style>` block in `index.html` (`:root` for light, `[data-theme="dark"]` for dark), including the accent colour `--accent`.
 
 ## Deploy on Vercel
 
